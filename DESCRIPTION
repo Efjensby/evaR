@@ -24,3 +24,5 @@ Imports:
     magrittr,
     rlang,
     tibble
+URL: https://github.com/Efjensby/evaR
+BugReports: https://github.com/Efjensby/evaR/issues
