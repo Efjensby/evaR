@@ -1,0 +1,26 @@
+Package: evaR
+Title: Personal Plotting and Analysis Utilities for Transcriptomic Research
+Version: 0.0.0.9000
+Authors@R: 
+    person(given = "Eva", family = "Ferlev Jensby", email = "evaferlev@hotmail.com", role = c("aut", "cre"))
+Description: A personal collection of functions for visualisation and analysis
+    in RNA-seq and transcriptomic research, including raincloud plots, volcano
+    plots, GSEA and ORA workflows, heatmaps, and Sankey diagrams.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: 
+    circlize,
+    ComplexHeatmap,
+    dplyr,
+    EnhancedVolcano,
+    fgsea,
+    ggalluvial,
+    ggdist,
+    ggplot2,
+    ggpubr,
+    grid,
+    magrittr,
+    rlang,
+    tibble
