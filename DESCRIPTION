@@ -1,6 +1,6 @@
 Package: evaR
 Title: Personal Plotting and Analysis Utilities for Transcriptomic Research
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: 
     person(given = "Eva", family = "Ferlev Jensby", email = "evaferlev@hotmail.com", role = c("aut", "cre"))
 Description: A personal collection of functions for visualisation and analysis
